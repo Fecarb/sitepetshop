@@ -1,0 +1,845 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* CORPO DA PÁGINA */
+body{
+    background-color:#b8f5d2;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#7ec8ff;
+}
+
+/* HEADER */
+header{
+    background-color:#a0ebc0;
+    text-align:center;
+    padding:30px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* TÍTULO */
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+    color:#6bbcff;
+}
+
+/* SUBTÍTULO */
+header h3{
+    font-size:22px;
+    margin-bottom:20px;
+    color:#89d0ff;
+}
+
+/* IMAGENS */
+.banner,
+.banner2{
+    max-width:300px;
+    width:100%;
+    height:auto;
+    display:block;
+    margin:20px auto;
+}
+
+/* EFEITO NAS IMAGENS */
+.banner,
+.banner2{
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+/* QUANDO PASSAR O MOUSE */
+.banner:hover,
+.banner2:hover{
+    transform: translateY(-10px);
+}
+
+/* MENU */
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+/* LINKS */
+nav ul li a{
+    text-decoration:none;
+    color:#5fb4ff;
+    background-color:white;
+    padding:12px 20px;
+    border-radius:12px;
+    transition:0.3s;
+    font-weight:bold;
+   /* border:2px dashed #7ec8ff;*/
+    position:relative;
+    overflow:hidden;
+    display:inline-block;
+}
+
+/* EFEITO HOVER */
+nav ul li a:hover{
+    background-color:#7ec8ff;
+    color:white;
+    transform:translateY(-4px);
+    box-shadow:
+        0 18px 35px rgba(0,0,0,.25),
+        0 0 18px rgba(59,130,246,.25);
+}
+
+/* EFEITO DE BRILHO */
+nav ul li a::before{
+    content:'';
+    position:absolute;
+    top:-50%;
+    left:-120%;
+    width:80%;
+    height:220%;
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.35),
+        transparent
+    );
+    transform:rotate(20deg);
+    transition:.8s;
+}
+
+/* PASSAGEM DE LUZ */
+nav ul li a:hover::before{
+    left:160%;
+}
+
+/* FORMULÁRIO */
+form{
+    margin-top:40px;
+    text-align:center;
+}
+
+/* LABEL */
+form label{
+    font-size:20px;
+    color:#5fb4ff;
+    font-weight:bold;
+}
+
+/* INPUT */
+input[type="email"]{
+    padding:12px;
+    width:280px;
+    border:2px solid #7ec8ff;
+    border-radius:10px;
+    margin:15px;
+    outline:none;
+}
+
+/* BOTÃO */
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    background-color:#7ec8ff;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* HOVER DO BOTÃO */
+button:hover{
+    background-color:#5fb4ff;
+    transform:scale(1.05);
+}
+
+/* RODAPÉ */
+footer{
+    background-color:#a0ebc0;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    box-shadow:0px -4px 10px rgba(0,0,0,0.1);
+}
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   ESTILOS EXCLUSIVOS DA PÁGINA DE LOJAS 
+   ========================================================================== */
+
+/* Container da seção de lojas */
+.cadastro-lojas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+/* Card central branco */
+.card-loja {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+/* Título interno do Card */
+.card-loja h2 {
+    color: #1e5f94;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* Espaçamento do endereço */
+.info-endereco {
+    margin-bottom: 25px;
+}
+
+/* Texto "Endereço:" */
+.label-endereco {
+    font-weight: bold;
+    color: #1e5f94;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+/* Texto com a rua e o bairro */
+.texto-endereco {
+    color: #4a5568;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Botão do Google Maps */
+.botao-mapa {
+    display: inline-block;
+    background-color: #7ec8ff;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(126, 200, 255, 0.4);
+}
+
+/* Efeito ao passar o mouse no botão do mapa */
+.botao-mapa:hover {
+    background-color: #5fb4ff;
+    transform: scale(1.05);
+}
+
+
+
+
+
+/* ==========================================================================
+   ESTILOS EXCLUSIVOS DA PÁGINA TRABALHE CONOSCO
+   ========================================================================== */
+
+/* Container da seção trabalhe conosco */
+.secao-trabalhe {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+/* Card central branco */
+.card-trabalhe {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    max-width: 550px;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+/* Título interno do Card */
+.card-trabalhe h2 {
+    color: #1e5f94;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* Texto descritivo da vaga */
+.texto-chamada {
+    color: #4a5568;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+/* Bloco de informações do e-mail */
+.info-email {
+    background-color: #f0fff4; /* Um fundo verde bem clarinho para dar destaque */
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px dashed #a0ebc0;
+    margin-bottom: 20px;
+}
+
+/* Texto "Envie seu currículo para:" */
+.label-email {
+    font-weight: bold;
+    color: #1e5f94;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* Link interativo do e-mail */
+.link-email {
+    color: #2b7fc3;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+/* Efeito ao passar o mouse por cima do e-mail */
+.link-email:hover {
+    color: #1e5f94;
+    transform: scale(1.03);
+}
+
+/* Pequena dica de texto cinza no rodapé do card */
+.dica-vaga {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+
+/* ==========================================================================
+   ESTILOS EXCLUSIVOS DA PÁGINA DE CONTATO 
+   ========================================================================== */
+
+/* Caixa branca centralizada */
+.card-contato {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+/* Título Azul */
+.card-contato h2 {
+    color: #1e5f94;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+/* Margem dos blocos */
+.bloco-item {
+    margin-bottom: 25px;
+}
+
+/* Títulos "WhatsApp:" e "Instagram:" */
+.subtitulo-contato {
+    font-weight: bold;
+    color: #1e5f94;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+/* Link Verde do WhatsApp */
+.botao-whatsapp {
+    text-decoration: none;
+    color: #25D366;
+    font-size: 20px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+/* Link Rosa do Instagram */
+.botao-instagram {
+    text-decoration: none;
+    color: #E1306C;
+    font-size: 20px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+/* Efeito ao passar o mouse nos links */
+.botao-whatsapp:hover, .botao-instagram:hover {
+    transform: scale(1.05);
+}
+
+/* Linha fina cinza */
+.linha-separadora {
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 20px 0;
+}
+
+/* Bloco do QR Code */
+.bloco-imagem {
+    margin-top: 20px;
+}
+
+/* Texto acima do QR Code */
+.texto-ajuda {
+    font-size: 14px;
+    color: #718096;
+    margin-bottom: 10px;
+}
+
+/* Imagem do QR Code */
+.qr-code-img {
+    max-width: 180px;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    border: 2px solid #e2e8f0;
+    padding: 5px;
+}
+
+
+
+
+
+/* ==========================================================================
+    PÁGINA TRABALHE CONOSCO
+   ========================================================================== */
+
+/* Card central branco */
+.card-trabalhe {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+/* Título interno */
+.card-trabalhe h2 {
+    color: #1e5f94;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+/* Bloco de destaque do e-mail */
+.bloco-email {
+    background-color: #f0fff4; /* Fundo verde bem clarinho */
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px dashed #a0ebc0;
+}
+
+/* Texto de instrução */
+.label-email {
+    font-weight: bold;
+    color: #1e5f94;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* Link do e-mail clicável */
+.link-email {
+    color: #2b7fc3;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+    display: inline-block;
+}
+
+/* Efeito ao passar o mouse */
+.link-email:hover {
+    color: #1e5f94;
+    transform: scale(1.03);
+}
+
+
+
+
+
+
+/* ==========================================================================
+   MENU HAMBURGUER RESPONSIVO (JavaScript Interativo)
+   ========================================================================== */
+
+/* Por padrão, esconde o botão do menu no computador */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 10;
+    margin: 10px auto;
+}
+
+/* Os três risquinhos do menu */
+.menu-toggle span {
+    width: 100%;
+    height: 3px;
+    background-color: #1e5f94; /* Cor azul do seu site */
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* Configurações para telas de celular */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex; /* Mostra o botão no celular */
+    }
+
+    /* Esconde o menu original para fora da tela */
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #ffffff;
+        padding: 20px 0;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        margin-top: 15px;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    /* CLASSE ATIVADA PELO JAVASCRIPT: Mostra o menu quando clicado */
+    nav ul.active {
+        display: flex;
+    }
+
+    /* Efeito de rotação que transforma os 3 risquinhos em um "X" ao clicar */
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+}
+
+
+
+
+
+/* ==========================================================================
+   ALERTAS DINÂMICOS DE FUNCIONAMENTO
+   ========================================================================== */
+
+.status-loja-container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #f7fafc;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    text-align: center;
+    font-family: sans-serif;
+    color: #2d3748;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+#status-loja-dinamico {
+    font-size: 16px;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+/* Badges (Etiquetas de Aberto/Fechado) */
+.badge-aberto {
+    background-color: #c6f6d5;
+    color: #22543d;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.badge-fechado {
+    background-color: #fed7d7;
+    color: #742a2a;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Alertas do Banho e Tosa */
+#status-banho-tosa {
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+
+/* Estilo para os dias que TEM banho e tosa */
+.banho-hoje {
+    background-color: #ebf8ff;
+    color: #2b6cb0;
+    border-left: 4px solid #3182ce;
+}
+
+/* Estilo para os dias normais */
+.banho-espera {
+    background-color: #edf2f7;
+    color: #4a5568;
+    border-left: 4px solid #cbd5e0;
+}
+
+
+
+/* ==========================================================================
+   INCREMENTO: SISTEMA DE CATÁLOGO E CESTA DE COMPRAS (MUNDO DOS PETS)
+   ========================================================================== */
+
+.container-catalogo {
+    max-width: 95%;
+    margin: 30px auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.vitrine {
+    flex: 3;
+}
+
+.vitrine h2 {
+    color: #1e5f94;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #7ec8ff;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.produto-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(30, 95, 148, 0.15);
+}
+
+.produto-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: #f7fafc;
+}
+
+.produto-info {
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.produto-info h3 {
+    font-size: 16px;
+    color: #2d3748;
+    margin-bottom: 10px;
+}
+
+.produto-info .preco {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1e5f94;
+    margin-bottom: 12px;
+}
+
+.btn-adicionar {
+    background-color: #a0ebc0;
+    color: #1e5f94;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    width: 100%;
+}
+
+.btn-adicionar:hover {
+    background-color: #7ec8ff;
+    color: white;
+}
+
+/* Estrutura Fixa da Cesta na Lateral */
+.cesta-container {
+    flex: 1;
+    min-width: 320px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 20px;
+    border: 1px solid #e2e8f0;
+}
+
+.cesta-header h2 {
+    font-size: 18px;
+    color: #1e5f94;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.cesta-vazia {
+    color: #a0aec0;
+    text-align: center;
+    padding: 30px 0;
+    font-style: italic;
+}
+
+.cesta-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.item-detalhes h4 {
+    font-size: 14px;
+    color: #2d3748;
+}
+
+.item-detalhes span {
+    font-size: 13px;
+    color: #1e5f94;
+    font-weight: bold;
+}
+
+.item-controles {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-qtd {
+    background-color: #edf2f7;
+    border: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #1e5f94;
+    cursor: pointer;
+}
+
+.btn-qtd:hover {
+    background-color: #e2e8f0;
+}
+
+.qtd-num {
+    font-weight: bold;
+    font-size: 14px;
+    min-width: 15px;
+    text-align: center;
+    color: #2d3748;
+}
+
+.cesta-total {
+    margin-top: 20px;
+    border-top: 2px solid #e2e8f0;
+    padding-top: 15px;
+}
+
+.total-linha {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: bold;
+    color: #2d3748;
+    margin-bottom: 15px;
+}
+
+#valor-total {
+    color: #1e5f94;
+    font-size: 20px;
+}
+
+.btn-finalizar {
+    width: 100%;
+    background-color: #1e5f94;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-finalizar:hover:not(:disabled) {
+    background-color: #2b7fc3;
+}
+
+.btn-finalizar:disabled {
+    background-color: #cbd5e0;
+    color: #718096;
+    cursor: not-allowed;
+}
+
+/* Responsividade do Catálogo para Celular */
+@media (max-width: 900px) {
+    .container-catalogo {
+        flex-direction: column;
+    }
+    .cesta-container {
+        width: 100%;
+        position: static;
+        margin-top: 25px;
+    }
+}

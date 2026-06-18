@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banho e Tosa - Mundo dos Pets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Serviços de Banho e Tosa</h1>
+        <h3>Selecione os cuidados ideais para o seu melhor amigo!</h3>
+        <button class="menu-toggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="compras.html">Comprar Produtos</a></li>
+            <li><a href="banho-tosa.html">Banho e Tosa</a></li>
+            <li><a href="sobre.html" target="_blank" rel="noopener noreferrer">Sobre</a></li>
+            <li><a href="lojas.html" target="_blank" rel="noopener noreferrer">Nossas Lojas</a></li>
+            <li><a href="trabalhe.html" target="_blank" rel="noopener noreferrer">Trabalhe Conosco</a></li>
+            <li><a href="contato.html" target="_blank" rel="noopener noreferrer">Contato</a></li>
+        </ul>
+</nav>
+    </header>
+
+    <div class="container-catalogo">
+        <!-- GRID DOS 30 SERVIÇOS -->
+        <main class="vitrine">
+            <h2>Nossos Serviços</h2>
+            <div class="produtos-grid">
+                <!-- Espaços de 1 a 30 gerados dinamicamente para você substituir -->
+                <!-- SERVIÇO 1 -->
+                <div class="produto-card" data-id="S1" data-nome="Banho Cão Pequeno" data-preco="45.00">
+                    <img src="servico1.png" alt="Banho Cão Pequeno" class="produto-img">
+                    <div class="produto-info">
+                        <h3>Banho Cão Pequeno</h3>
+                        <p class="preco">R$ 45,00</p>
+                        <button class="btn-adicionar">Adicionar à Cesta</button>
+                    </div>
+                </div>
+                <!-- SERVIÇO 2 -->
+                <div class="produto-card" data-id="S2" data-nome="Tosa Higiênica" data-preco="30.00">
+                    <img src="servico2.png" alt="Tosa Higiênica" class="produto-img">
+                    <div class="produto-info">
+                        <h3>Tosa Higiênica</h3>
+                        <p class="preco">R$ 30,00</p>
+                        <button class="btn-adicionar">Adicionar à Cesta</button>
+                    </div>
+                </div>
+                <!-- SERVIÇO 3 -->
+                <div class="produto-card" data-id="S3" data-nome="Hidratação de Pelagem" data-preco="25.00">
+                    <img src="servico3.png" alt="Hidratação de Pelagem" class="produto-img">
+                    <div class="produto-info">
+                        <h3>Hidratação de Pelagem</h3>
+                        <p class="preco">R$ 25,00</p>
+                        <button class="btn-adicionar">Adicionar à Cesta</button>
+                    </div>
+                </div>
+
+                <!-- Repetição estruturada do 4 ao 30 para preenchimento de fotos e preços -->
+                <!-- [OS PRÓXIMOS BLOCOS SEGUEM O MESMO PADRÃO COM ID DE S4 ATÉ S30] -->
+                <!-- Mude os src="servicoX.png", data-nome e data-preco conforme fotografar -->
+                <script>
+                    // Este script gera visualmente os espaços vazios do 4 ao 30 para seu HTML ficar limpo
+                    for(let i=4; i<=30; i++) {
+                        document.write(`
+                        <div class="produto-card" data-id="S${i}" data-nome="Serviço Banho/Tosa ${i}" data-preco="${(35 + i).toFixed(2)}">
+                            <img src="servico${i}.png" alt="Serviço ${i}" class="produto-img">
+                            <div class="produto-info">
+                                <h3>Serviço Banho/Tosa ${i}</h3>
+                                <p class="preco">R$ ${(35 + i).toFixed(2).replace('.', ',')}</p>
+                                <button class="btn-adicionar">Adicionar à Cesta</button>
+                            </div>
+                        </div>
+                        `);
+                    }
+                </script>
+            </div>
+        </main>
+
+        <!-- CESTA LATERAL DE AGENDAMENTO -->
+        <aside class="cesta-container">
+            <div class="cesta-header">
+                <h2>Sua Cesta de Serviços 🛒</h2>
+            </div>
+            <div class="cesta-itens" id="cesta-itens">
+                <p class="cesta-vazia">Nenhum serviço selecionado.</p>
+            </div>
+            <div class="cesta-total">
+                <div class="total-linha">
+                    <span>Total:</span>
+                    <span id="valor-total">R$ 0,00</span>
+                </div>
+                <button class="btn-finalizar" id="btn-finalizar" disabled>Agendar via WhatsApp</button>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <img src="turma.png" alt="Equipe PetShop" class="banner2">
+        <p>&copy; 2026 PetShop Mundo dos Pets. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

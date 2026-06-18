@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Produtos - Mundo dos Pets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Loja Mundo dos Pets</h1>
+        <h3>Rações, brinquedos, acessórios e medicamentos para seu pet!</h3>
+        <button class="menu-toggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="compras.html">Comprar Produtos</a></li>
+            <li><a href="banho-tosa.html">Banho e Tosa</a></li>
+            <li><a href="sobre.html" target="_blank" rel="noopener noreferrer">Sobre</a></li>
+            <li><a href="lojas.html" target="_blank" rel="noopener noreferrer">Nossas Lojas</a></li>
+            <li><a href="trabalhe.html" target="_blank" rel="noopener noreferrer">Trabalhe Conosco</a></li>
+            <li><a href="contato.html" target="_blank" rel="noopener noreferrer">Contato</a></li>
+        </ul>
+</nav>
+    </header>
+
+    <div class="container-catalogo">
+        <!-- GRID DOS 100 PRODUTOS -->
+        <main class="vitrine">
+            <h2>Nossos Produtos</h2>
+            <div class="produtos-grid">
+                <!-- PRODUTO 1 -->
+                <div class="produto-card" data-id="P1" data-nome="Ração Premium Premium 1kg" data-preco="29.90">
+                    <img src="produto1.png" alt="Ração Premium" class="produto-img">
+                    <div class="produto-info">
+                        <h3>Ração Premium 1kg</h3>
+                        <p class="preco">R$ 29,90</p>
+                        <button class="btn-adicionar">Adicionar à Cesta</button>
+                    </div>
+                </div>
+                <!-- PRODUTO 2 -->
+                <div class="produto-card" data-id="P2" data-nome="Brinquedo Mordedor Osso" data-preco="15.50">
+                    <img src="produto2.png" alt="Brinquedo Mordedor Osso" class="produto-img">
+                    <div class="produto-info">
+                        <h3>Brinquedo Mordedor Osso</h3>
+                        <p class="preco">R$ 15,50</p>
+                        <button class="btn-adicionar">Adicionar à Cesta</button>
+                    </div>
+                </div>
+
+                <!-- Estrutura automatizada do 3 ao 100 para simplificar seu arquivo. -->
+                <!-- Só alterar o src="produtoX.png", data-nome e data-preco quando colocar suas fotos -->
+                <script>
+                    for(let i=3; i<=100; i++) {
+                        document.write(`
+                        <div class="produto-card" data-id="P${i}" data-nome="Produto Pet ${i}" data-preco="${(10 + i).toFixed(2)}">
+                            <img src="produto${i}.png" alt="Produto ${i}" class="produto-img">
+                            <div class="produto-info">
+                                <h3>Produto Pet ${i}</h3>
+                                <p class="preco">R$ ${(10 + i).toFixed(2).replace('.', ',')}</p>
+                                <button class="btn-adicionar">Adicionar à Cesta</button>
+                            </div>
+                        </div>
+                        `);
+                    }
+                </script>
+            </div>
+        </main>
+
+        <!-- CESTA LATERAL DE COMPRAS -->
+        <aside class="cesta-container">
+            <div class="cesta-header">
+                <h2>Seu Carrinho 🛒</h2>
+            </div>
+            <div class="cesta-itens" id="cesta-itens">
+                <p class="cesta-vazia">Seu carrinho está vazio.</p>
+            </div>
+            <div class="cesta-total">
+                <div class="total-linha">
+                    <span>Total:</span>
+                    <span id="valor-total">R$ 0,00</span>
+                </div>
+                <button class="btn-finalizar" id="btn-finalizar" disabled>Enviar Pedido via WhatsApp</button>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <img src="turma.png" alt="Equipe PetShop" class="banner2">
+        <p>&copy; 2026 PetShop Mundo dos Pets. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

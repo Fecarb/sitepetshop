@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop Mundo dos Pets</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Seja Bem-Vindo ao PetShop Mundo dos Pets</h1>
+
+        <img src="fundoTransparante.png" alt="Banner PetShop" class="banner">
+
+        <h3>Como podemos te ajudar?</h3>
+
+        <button class="menu-toggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>  
+        </button> 
+
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="compras.html">Comprar Produtos</a></li>
+                <li><a href="banho-tosa.html">Banho e Tosa</a></li>
+                <li><a href="sobre.html" target="_blank" rel="noopener noreferrer">Sobre</a></li>
+                <li><a href="lojas.html" target="_blank" rel="noopener noreferrer">Nossas Lojas</a></li>
+                <li><a href="trabalhe.html" target="_blank" rel="noopener noreferrer">Trabalhe Conosco</a></li>
+                <li><a href="contato.html" target="_blank" rel="noopener noreferrer">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="status-loja-container">
+            <div id="status-loja-dinamico">Carregando status da loja...</div>
+    
+            <div id="status-banho-tosa"></div>
+        </div>
+
+        <section class="cadastro">
+            <form action="/cadastrar-email" method="POST">
+
+                <label for="email">Cadastre seu e-mail:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="seuemail@exemplo.com"
+                    required>
+
+                <button type="submit">Cadastrar</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <img src="turma.png" alt="Equipe PetShop" class="banner2">
+
+        <p>&copy; 2014 PetShop Mundo dos Pets. Todos os direitos reservados.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
